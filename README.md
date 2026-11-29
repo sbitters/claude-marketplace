@@ -4,7 +4,7 @@ My personal Claude Code plugin marketplace (`personal-plugins`).
 
 ## Install
 
-Add the marketplace once per machine (the repo is private, so git on that machine must be able to clone it, e.g. via `gh auth login` or an SSH key):
+Add the marketplace once per machine:
 
 ```
 /plugin marketplace add sbitters/claude-marketplace
@@ -22,7 +22,7 @@ Or in one step (Claude Code 2.1.275+):
 /plugin install help-me-compact --marketplace sbitters/claude-marketplace
 ```
 
-Pull updates later with `/plugin marketplace update personal-plugins`. For background auto-updates of a private repo, set `GITHUB_TOKEN` (or `GH_TOKEN`) in the environment.
+Pull updates later with `/plugin marketplace update personal-plugins`.
 
 ## Plugins
 
