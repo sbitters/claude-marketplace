@@ -29,6 +29,7 @@ Pull updates later with `/plugin marketplace update personal-plugins`.
 | Plugin | What it does | Invoke |
 |---|---|---|
 | `help-me-compact` | Says whether now is a good moment to `/compact` or `/clear`, and drafts the compact instruction. | `/help-me-compact:help-me-compact` |
+| `deutsch-stil` | My German writing style: loads automatically whenever Claude writes German text for me. | `/deutsch-stil:deutsch-stil` |
 
 ## Adding a plugin
 
