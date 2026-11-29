@@ -1,0 +1,8 @@
+{
+  "name": "help-me-compact",
+  "description": "Ask whether now is a good moment to /compact (or /clear) the session, and get a ready-made compact instruction.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Sven Bitters"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "personal-plugins",
+  "owner": {
+    "name": "Sven Bitters"
+  },
+  "metadata": {
+    "description": "My personal Claude Code plugins and skills.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "help-me-compact",
+      "source": "./plugins/help-me-compact",
+      "description": "Ask whether now is a good moment to /compact (or /clear) the session, and get a ready-made compact instruction.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}
