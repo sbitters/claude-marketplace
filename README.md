@@ -1,6 +1,6 @@
 # claude-marketplace
 
-My personal Claude Code plugin marketplace (`personal-plugins`).
+My personal Claude Code plugin marketplace (`sven-bitters-plugins`).
 
 ## Install
 
@@ -13,7 +13,7 @@ Add the marketplace once per machine:
 Then install plugins from it:
 
 ```
-/plugin install help-me-compact@personal-plugins
+/plugin install help-me-compact@sven-bitters-plugins
 ```
 
 Or in one step (Claude Code 2.1.275+):
@@ -22,7 +22,7 @@ Or in one step (Claude Code 2.1.275+):
 /plugin install help-me-compact --marketplace sbitters/claude-marketplace
 ```
 
-Pull updates later with `/plugin marketplace update personal-plugins`.
+Pull updates later with `/plugin marketplace update sven-bitters-plugins`.
 
 ## Plugins
 
