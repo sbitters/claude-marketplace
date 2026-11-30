@@ -1,6 +1,6 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "personal-plugins",
+  "name": "sven-bitters-plugins",
   "owner": {
     "name": "Sven Bitters"
   },
